@@ -1,0 +1,6 @@
+{
+  "name": "ፋውሌሾ — Coordinator Portal",
+  "description": "Foliishsho (ፎሊሾ) Fuel Station Coordinator & Hawassa City Operations Dashboard for managing live queues, station fuel availability, and daily 1-refill quota enforcement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
